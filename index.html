@@ -44,8 +44,8 @@
   <!-- Icons -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 
-  <link rel="stylesheet" href="css/style.css?v=20261222l">
-  <link rel="stylesheet" href="css/portfolio-fixes.css?v=20261222l">
+  <link rel="stylesheet" href="css/style.css?v=20261222m">
+  <link rel="stylesheet" href="css/portfolio-fixes.css?v=20261222m">
 </head>
 <body>
 
@@ -57,7 +57,6 @@
         <a href="#about" class="nav-link">About</a>
         <a href="#projects" class="nav-link">Projects</a>
         <a href="#experience" class="nav-link">Experience</a>
-        <a href="#skills" class="nav-link">Skills</a>
         <a href="#certifications" class="nav-link">Certifications</a>
         <a href="#education" class="nav-link">Research</a>
         <a href="#contact" class="nav-link">Contact</a>
@@ -167,23 +166,17 @@
   <!-- ========== ABOUT ========== -->
   <section class="section about-section" id="about">
     <div class="container">
-      <div class="section-header">
-        <span class="section-label">About</span>
-        <h2 class="section-title">The practitioner who operates across both sides of the line.</h2>
-      </div>
       <div class="about-grid">
         <div class="about-photo-col">
           <div class="about-photo-wrap">
             <img src="images/web/portrait.webp" alt="Fahim Ahmad assembling a tracked robot chassis in the lab" loading="lazy" class="about-photo">
           </div>
-          <div class="about-meta glass-card">
-            <div class="meta-row"><i class="fa-solid fa-location-dot"></i> Dhaka, Bangladesh</div>
-            <div class="meta-row"><i class="fa-solid fa-envelope"></i> fahimahmad.work@gmail.com</div>
-            <div class="meta-row"><i class="fa-solid fa-phone"></i> +880 172 517 4166</div>
-            <div class="meta-row"><i class="fa-brands fa-linkedin-in"></i> linkedin.com/in/fahim-ahmad</div>
-          </div>
         </div>
         <div class="about-text-col">
+          <div class="section-header about-header">
+            <span class="section-label">About me</span>
+            <h2 class="section-title">The practitioner who operates across both sides of the line.</h2>
+          </div>
           <p class="about-lead">
             I design robots and lead the teams that build them. My work takes complex hardware from a written requirement to a machine that passes military acceptance and works in the field.
           </p>
@@ -201,6 +194,41 @@
             <span class="glass-chip">MIL-STD Design</span>
             <span class="glass-chip">FMEA</span>
             <span class="glass-chip">ASME Member</span>
+          </div>
+          <details class="sk-acc" id="skills">
+            <summary class="sk-head">
+              <span>Skills &amp; tools</span>
+              <span class="xp-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="sk-body">
+                <div class="sk-group">
+                  <h3 class="sk-title">CAD &amp; Mechanical Design</h3>
+                  <p class="sk-items">SolidWorks (CSWP) · Sheet Metal · Weldments · Mold Tools · Surfacing · Drawing Tools · Model Based Definition · SOLIDWORKS API · Fusion 360 · Autodesk Design Modeler · SpaceClaim · GD&amp;T · DFM / DFA</p>
+                </div>
+                <div class="sk-group">
+                  <h3 class="sk-title">Simulation &amp; Analysis</h3>
+                  <p class="sk-items">SolidWorks Simulation · ANSYS Workbench · FEA · FMEA · Structural Analysis</p>
+                </div>
+                <div class="sk-group">
+                  <h3 class="sk-title">Robotics &amp; Systems</h3>
+                  <p class="sk-items">6-DOF Kinematics · Control Systems · Sensor Integration · CANBus · AGV / ROV / UAV · ROS (basic) · Python</p>
+                </div>
+                <div class="sk-group">
+                  <h3 class="sk-title">Project Management</h3>
+                  <p class="sk-items">MS Project · Jira · Notion · Stakeholder Mgmt · Risk Management · KPI Tracking · BOM Management · Budget Control</p>
+                </div>
+                <div class="sk-group">
+                  <h3 class="sk-title">Standards</h3>
+                  <p class="sk-items">MIL-STD-810H · MIL-STD-461G · MIL-STD-1472H</p>
+                </div>
+                <div class="sk-group">
+                  <h3 class="sk-title">Manufacturing</h3>
+                  <p class="sk-items">CNC Machining · Lathe &amp; Milling · FDM 3D Printing · Ultimaker Cura · Creality · Anycubic</p>
+                </div>
+            </div>
+          </details>
+          <div class="about-cta">
+            <a href="#contact" class="btn-primary"><i class="fa-solid fa-envelope"></i> Contact me</a>
           </div>
         </div>
       </div>
@@ -460,97 +488,6 @@
             </ul>
           </div>
         </details>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- ========== SKILLS ========== -->
-  <section class="section" id="skills">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-label">Expertise</span>
-        <h2 class="section-title">Skills &amp; Tools</h2>
-      </div>
-      <div class="skills-grid">
-
-        <div class="skill-group glass-card">
-          <h3 class="skill-group-title"><i class="fa-solid fa-cube"></i> CAD &amp; Mechanical Design</h3>
-          <div class="chip-wrap">
-            <span class="glass-chip">SolidWorks (CSWP)</span>
-            <span class="glass-chip">Sheet Metal</span>
-            <span class="glass-chip">Weldments</span>
-            <span class="glass-chip">Mold Tools</span>
-            <span class="glass-chip">Surfacing</span>
-            <span class="glass-chip">Drawing Tools</span>
-            <span class="glass-chip">Model Based Definition</span>
-            <span class="glass-chip">SOLIDWORKS API</span>
-            <span class="glass-chip">Fusion 360</span>
-            <span class="glass-chip">Autodesk Design Modeler</span>
-            <span class="glass-chip">SpaceClaim</span>
-            <span class="glass-chip">GD&amp;T</span>
-            <span class="glass-chip">DFM / DFA</span>
-          </div>
-        </div>
-
-        <div class="skill-group glass-card">
-          <h3 class="skill-group-title"><i class="fa-solid fa-chart-line"></i> Simulation &amp; Analysis</h3>
-          <div class="chip-wrap">
-            <span class="glass-chip">SolidWorks Simulation</span>
-            <span class="glass-chip">ANSYS Workbench</span>
-            <span class="glass-chip">FEA</span>
-            <span class="glass-chip">FMEA</span>
-            <span class="glass-chip">Structural Analysis</span>
-          </div>
-        </div>
-
-        <div class="skill-group glass-card">
-          <h3 class="skill-group-title"><i class="fa-solid fa-robot"></i> Robotics &amp; Systems</h3>
-          <div class="chip-wrap">
-            <span class="glass-chip">6-DOF Kinematics</span>
-            <span class="glass-chip">Control Systems</span>
-            <span class="glass-chip">Sensor Integration</span>
-            <span class="glass-chip">CANBus</span>
-            <span class="glass-chip">AGV / ROV / UAV</span>
-            <span class="glass-chip">ROS (basic)</span>
-            <span class="glass-chip">Python</span>
-          </div>
-        </div>
-
-        <div class="skill-group glass-card">
-          <h3 class="skill-group-title"><i class="fa-solid fa-diagram-project"></i> Project Management</h3>
-          <div class="chip-wrap">
-            <span class="glass-chip">MS Project</span>
-            <span class="glass-chip">Jira</span>
-            <span class="glass-chip">Notion</span>
-            <span class="glass-chip">Stakeholder Mgmt</span>
-            <span class="glass-chip">Risk Management</span>
-            <span class="glass-chip">KPI Tracking</span>
-            <span class="glass-chip">BOM Management</span>
-            <span class="glass-chip">Budget Control</span>
-          </div>
-        </div>
-
-        <div class="skill-group glass-card">
-          <h3 class="skill-group-title"><i class="fa-solid fa-shield-halved"></i> Standards</h3>
-          <div class="chip-wrap">
-            <span class="glass-chip">MIL-STD-810H</span>
-            <span class="glass-chip">MIL-STD-461G</span>
-            <span class="glass-chip">MIL-STD-1472H</span>
-          </div>
-        </div>
-
-        <div class="skill-group glass-card">
-          <h3 class="skill-group-title"><i class="fa-solid fa-screwdriver-wrench"></i> Manufacturing</h3>
-          <div class="chip-wrap">
-            <span class="glass-chip">CNC Machining</span>
-            <span class="glass-chip">Lathe &amp; Milling</span>
-            <span class="glass-chip">FDM 3D Printing</span>
-            <span class="glass-chip">Ultimaker Cura</span>
-            <span class="glass-chip">Creality</span>
-            <span class="glass-chip">Anycubic</span>
-          </div>
-        </div>
 
       </div>
     </div>
@@ -984,8 +921,8 @@
     </div>
   </footer>
 
-  <script src="js/main.js?v=20261222l"></script>
-  <script src="js/terrain.js?v=20261222l" defer></script>
-  <script src="js/tiles.js?v=20261222l" defer></script>
+  <script src="js/main.js?v=20261222m"></script>
+  <script src="js/terrain.js?v=20261222m" defer></script>
+  <script src="js/tiles.js?v=20261222m" defer></script>
 </body>
 </html>
