@@ -1915,3 +1915,11 @@ body { overflow-x: hidden; }
   .pp-gallery { columns: 1; }
 }
 .cv-dropdown { background: #121212; }
+
+/* ── BACKGROUND LATTICE (js/mesh.js) ─────────────────────── */
+.mesh-bg { position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; height: 100lvh; z-index: -1; pointer-events: none; }
+/* Solid cards keep text clear of the lattice and avoid re-blurring it every frame. */
+.glass-card { background: #111214; backdrop-filter: none; -webkit-backdrop-filter: none; }
+.glass-card:hover { background: #17191c; }
+.glass-card .glass-chip, .glass-chip, .btn-ghost, .btn-glass { backdrop-filter: none; -webkit-backdrop-filter: none; }
+.pp-table { background: #0d0e10; }
