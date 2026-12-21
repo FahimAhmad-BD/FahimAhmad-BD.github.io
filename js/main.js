@@ -99,28 +99,19 @@ function carousel(element, swipeZone, go) {
 const hero = one('#hero');
 if (hero) {
   const slides = all('.shot',hero);
-  const rotation = one('.photo-rotation',hero);
   const motion = matchMedia('(prefers-reduced-motion: reduce)');
-  const photoDelay = 30_000;
+  const photoDelay = 18_000;
   let current = 0;
   let timer;
-  let playing = !motion.matches;
 
   function schedulePhoto() {
     clearTimeout(timer);
-    if (playing && !document.hidden && slides.length > 1) {
+    if (!motion.matches && !document.hidden && slides.length > 1) {
       timer = setTimeout(() => showPhoto(1), photoDelay);
     }
   }
-  function setRotation(enabled) {
-    playing = enabled;
-    const label = enabled ? 'Pause slideshow' : 'Play slideshow';
-    rotation.setAttribute('aria-label', label);
-    rotation.title = label;
-    one('path',rotation).setAttribute('d', enabled
-      ? 'M5 4h5v16H5z M14 4h5v16h-5z'
-      : 'M6 3l15 9-15 9z');
-    one('.photo-label',hero).setAttribute('aria-live', enabled ? 'off' : 'polite');
+  function updateMotion() {
+    one('.photo-label',hero).setAttribute('aria-live', motion.matches ? 'polite' : 'off');
     schedulePhoto();
   }
   function showPhoto(dir) {
@@ -136,10 +127,9 @@ if (hero) {
     schedulePhoto();
   }
   carousel(hero, hero, showPhoto);
-  rotation.addEventListener('click', () => setRotation(!playing));
-  motion.addEventListener('change', () => setRotation(!motion.matches));
+  motion.addEventListener('change', updateMotion);
   document.addEventListener('visibilitychange', schedulePhoto);
-  setRotation(playing);
+  updateMotion();
 
   const filters = all('[data-filter]');
   function filterProjects(selected) {

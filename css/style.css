@@ -63,8 +63,11 @@ nav {gap:clamp(20px,2.45vw,42px)}
 /* The workshop photograph blends into the text panel. */
 #hero {position:relative;isolation:isolate;background:transparent;overflow:hidden}
 .hero-inner {position:relative;min-height:clamp(590px,calc(100svh - var(--bar) - 152px),820px);display:flex;align-items:center;padding-block:clamp(62px,6vw,115px)}
-.photos {position:absolute;inset:0 0 0 auto;width:65%;z-index:-1;touch-action:pan-y pinch-zoom}
-.shot {position:absolute;inset:0;height:100%;object-fit:cover;object-position:51% 20%;opacity:0;transition:opacity .65s}
+.photos {position:absolute;inset:0 0 0 auto;width:65%;z-index:-1;isolation:isolate;touch-action:pan-y pinch-zoom}
+.shot {position:absolute;inset:0;height:100%;object-fit:cover;object-position:51% 20%;opacity:0;
+  /* Keep the combined brightness steady while both slides are visible. */
+  mix-blend-mode:plus-lighter;transition:opacity 1.4s ease-in-out,transform .66s ease-out;
+}
 .shot.current {opacity:1}
 .shot:nth-child(2){object-position:48% 50%}
 .shot:nth-child(3){object-position:36% 40%}
@@ -522,7 +525,6 @@ h1 span,h2 span,.role span {color:var(--accent);text-shadow:0 0 21px #c0c0c042}
 .photo-options {gap:7px}
 .photo-controls .icon-btn {width:38px;height:38px}
 .photo-controls .previous {background-color:#28282878}
-.photo-rotation .ic {width:16px;height:16px;fill:currentColor;stroke:none}
 .photo-controls .icon-btn:hover {background-color:#707070}
 .numbers,.project,.papers article,.pp-facts,.extras,.pp-table,.addresses,.filters {
   border-radius:var(--radius);border:1px solid var(--stroke);border-top-color:#ececec5e;
@@ -724,7 +726,7 @@ dialog::backdrop {background-color:#0e0e0eaa;backdrop-filter:blur(9px)}
     .photo-controls,.numbers,.btn,.project,.cert,.papers article,.addresses,.pp-facts,.extras,.pp-table {
       --glint:radial-gradient(ellipse 240px 155px at var(--lx,18%) var(--ly,-50px),#e3e3e320,transparent 100%);
     }
-    .shot {transform:scale(1.022) translate(var(--slide-x,0px),var(--slide-y,0px));transition:opacity .65s,transform .66s ease-out}
+    .shot {transform:scale(1.022) translate(var(--slide-x,0px),var(--slide-y,0px))}
   }
 }
 @media(prefers-reduced-motion:reduce) {

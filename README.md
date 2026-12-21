@@ -29,7 +29,7 @@ The mesh reacts to the mouse, scrolling and taps. It settles when idle. With red
 - Adjust colors, type and responsive layouts in `css/style.css`. The first section defines the design variables. The code in `js/main.js` controls navigation, the photo carousel, filters, dialogs and copy-email action.
 - Keep the typeface licenses in `fonts/` with the font files. The images directory includes the optimized assets used by this edition. Keep the source photography separately for future editing.
 
-The homepage slideshow advances every 30 seconds. The middle button pauses or resumes it. Using an arrow or swiping restarts the countdown while the slideshow is playing. The slideshow starts paused if you prefer reduced motion.
+The homepage photos change every 18 seconds with a 1.4-second crossfade. Using an arrow or swiping resets the countdown. If reduced motion is enabled, the photos change manually without animation.
 
 Use the arrow buttons to browse the workshop photos and project galleries. With gallery controls focused, the left and right arrow keys change the image. Escape closes a dialog or the mobile menu.
 
