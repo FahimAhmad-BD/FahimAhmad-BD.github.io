@@ -1841,3 +1841,25 @@ body { overflow-x: hidden; }
   }
   html { scroll-behavior: auto; }
 }
+
+/* ── PUBLICATIONS GRID + CERT VERIFY LINK ────────────────── */
+.pubs-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+.pubs-grid > * { min-width: 0; }
+.pub-venue, .pub-authors { text-align: left; }
+.edu-courses-label { margin-right: 10px; }
+.edu-clubs { padding-top: 16px; }
+.edu-clubs .edu-courses-label { margin-bottom: 12px; }
+.pub-authors strong { color: var(--white); font-weight: 600; }
+.cert-verify { color: #4fc3f7; text-decoration: underline; text-underline-offset: 3px; }
+.cert-verify:hover { color: var(--white); }
+@media (max-width: 1024px) { .pubs-grid { grid-template-columns: 1fr; } }
+.nav-link { white-space: nowrap; }
+@media (min-width: 901px) and (max-width: 1100px) {
+  .nav-inner { gap: 16px; }
+  .nav-links { gap: 0; }
+  .nav-link { padding: 7px 9px; }
+}
