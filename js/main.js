@@ -89,15 +89,18 @@ const revealEls = document.querySelectorAll(
 const revealObserver = new IntersectionObserver(entries => {
   entries.forEach(entry => {
     if (entry.isIntersecting) {
-      entry.target.classList.add('visible');
-      revealObserver.unobserve(entry.target);
+      const el = entry.target;
+      el.classList.add('visible');
+      revealObserver.unobserve(el);
+      // Once shown, drop the reveal styles so hover effects respond at once.
+      setTimeout(() => { el.classList.remove('reveal', 'visible'); el.style.transitionDelay = ''; }, 750);
     }
   });
 }, { threshold: 0.08 });
 
 revealEls.forEach((el, i) => {
   el.classList.add('reveal');
-  el.style.transitionDelay = `${(i % 4) * 60}ms`;
+  el.style.transitionDelay = `${(i % 4) * 45}ms`;
   revealObserver.observe(el);
 });
 
