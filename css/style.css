@@ -1872,13 +1872,6 @@ body { overflow-x: hidden; }
 .project-img-wrap { display: block; }
 .project-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 8px; }
 .btn-sm { padding: 9px 20px; font-size: 0.85rem; }
-.certs-more { margin-top: 24px; }
-.certs-more > summary { list-style: none; width: fit-content; }
-.certs-more > summary::-webkit-details-marker { display: none; }
-.certs-more .more-open, .certs-more[open] .more-closed { display: none; }
-.certs-more[open] .more-open { display: inline; }
-.certs-more[open] > summary i { transform: rotate(180deg); }
-.certs-more[open] .cert-group-title { margin-top: 40px; }
 
 .pp-back { margin-left: auto; }
 .pp-main { padding-top: 128px; padding-bottom: 96px; }
