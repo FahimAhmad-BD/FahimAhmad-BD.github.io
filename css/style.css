@@ -1845,7 +1845,7 @@ body { overflow-x: hidden; }
 /* ── PUBLICATIONS GRID + CERT VERIFY LINK ────────────────── */
 .pubs-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, 1fr);
   gap: 16px;
 }
 .pubs-grid > * { min-width: 0; }
@@ -1863,3 +1863,62 @@ body { overflow-x: hidden; }
   .nav-links { gap: 0; }
   .nav-link { padding: 7px 9px; }
 }
+
+/* ── DECEMBER 2026: NAME LOGO, PROJECT CARDS, PROJECT PAGES ── */
+.nav-logo, .nav-logo:hover { width: auto; background: none; border: none; border-radius: 0; white-space: nowrap; }
+.js-title { font-family: var(--font-head); font-size: clamp(1.5rem, 2.6vw, 2rem); font-weight: 800; letter-spacing: -0.02em; line-height: 1.15; }
+.projects-two { grid-template-columns: repeat(2, 1fr); }
+.projects-two .project-img { height: 300px; }
+.project-img-wrap { display: block; }
+.project-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 8px; }
+.btn-sm { padding: 9px 20px; font-size: 0.85rem; }
+.certs-more { margin-top: 24px; }
+.certs-more > summary { list-style: none; width: fit-content; }
+.certs-more > summary::-webkit-details-marker { display: none; }
+.certs-more .more-open, .certs-more[open] .more-closed { display: none; }
+.certs-more[open] .more-open { display: inline; }
+.certs-more[open] > summary i { transform: rotate(180deg); }
+.certs-more[open] .cert-group-title { margin-top: 40px; }
+
+.pp-back { margin-left: auto; }
+.pp-main { padding-top: 128px; padding-bottom: 96px; }
+.pp-main > section, .pp-cols { margin-top: 72px; }
+.pp-main h2 { font-family: var(--font-head); font-size: 1.5rem; font-weight: 800; letter-spacing: -0.02em; margin-bottom: 20px; }
+.pp-title { font-family: var(--font-head); font-size: clamp(2.2rem, 6vw, 4rem); font-weight: 900; letter-spacing: -0.03em; line-height: 1.05; }
+.pp-sub { font-size: 1.15rem; color: var(--white-80); margin: 16px 0 20px; max-width: 46ch; }
+.pp-hero { margin: 40px 0 16px; }
+.pp-hero img { width: 100%; height: clamp(260px, 56vw, 620px); object-fit: cover; border-radius: var(--radius-lg); }
+.pp-main figcaption { margin-top: 10px; font-size: 0.85rem; color: #b5bdc7; }
+.pp-facts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 32px; }
+.pp-facts > div { padding: 20px 22px; min-width: 0; }
+.pp-facts dt { font-size: 0.85rem; color: #b5bdc7; margin-bottom: 6px; }
+.pp-facts dd { font-weight: 600; line-height: 1.4; }
+.pp-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; }
+.pp-cols p { color: var(--white-80); line-height: 1.75; margin-bottom: 16px; max-width: 65ch; }
+.pp-cols .tl-list li { font-size: 1rem; color: var(--white-80); }
+.pp-video .video-wrap { border-radius: var(--radius-lg); }
+.pp-table { overflow-x: auto; border: 1px solid var(--glass-border); border-radius: var(--radius-md); }
+.pp-table table { width: 100%; border-collapse: collapse; }
+.pp-table th, .pp-table td { text-align: left; padding: 13px 20px; border-bottom: 1px solid var(--glass-border); font-weight: 500; }
+.pp-table thead th { color: var(--white); font-weight: 700; background: var(--glass-bg); }
+.pp-table tbody th { color: #b5bdc7; }
+.pp-table tbody tr:last-child > * { border-bottom: none; }
+.pp-note { margin-top: 14px; color: #b5bdc7; font-size: 0.92rem; }
+.pp-gallery { columns: 3; column-gap: 16px; }
+.pp-gallery figure { break-inside: avoid; margin-bottom: 24px; }
+.pp-gallery img { width: 100%; height: auto; border-radius: var(--radius-md); }
+.pp-next { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; margin-top: 72px; }
+@media (max-width: 900px) {
+  .projects-two { grid-template-columns: 1fr; }
+  .projects-two .project-img { height: 240px; }
+  .pp-main { padding-top: 104px; }
+  .pp-facts { grid-template-columns: repeat(2, 1fr); }
+  .pp-cols { grid-template-columns: 1fr; }
+  .pp-gallery { columns: 2; }
+}
+@media (max-width: 600px) {
+  .pp-main > section, .pp-cols { margin-top: 56px; }
+  .pp-table th, .pp-table td { padding: 11px 12px; font-size: 0.9rem; }
+  .pp-gallery { columns: 1; }
+}
+.cv-dropdown { background: #121212; }
