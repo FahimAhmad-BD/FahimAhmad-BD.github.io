@@ -167,6 +167,10 @@ details[open]>summary .ic,.more[aria-expanded=true] .ic {transform:rotate(45deg)
 .papers p:not(.kicker) {color:var(--soft);margin-top:7px}
 .papers .kicker {margin-top:24px}
 .honors {list-style:none;padding:0}
+.honor-links {display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:10px}
+.honor-links a {display:inline-flex;align-items:center;gap:5px;font:500 .78rem/1.5 var(--mono);letter-spacing:.09em;text-transform:uppercase;color:var(--accent);transition:color .2s}
+.honor-links a:hover {color:var(--text)}
+.honor-links .ic {width:14px;height:14px}
 .cert-note,.cert p,.media-text,.foot span,.foot .top {color:var(--soft);font-size:.91rem}
 .certs {display:grid;grid-template-columns:1fr 1fr;gap:0 44px}
 .cert {display:flex;align-items:center;gap:20px;border-top:1px solid var(--line);padding:22px 0}
