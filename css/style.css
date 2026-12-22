@@ -173,7 +173,7 @@ details[open]>summary .ic,.more[aria-expanded=true] .ic {transform:rotate(45deg)
 .cert h3 {font-size:1.15rem;line-height:1.4;letter-spacing:-.01em;margin-bottom:5px}
 .badge {display:grid;place-items:center;width:72px;flex:none}
 .badge .ic {width:38px;height:38px;color:var(--muted)}
-.cert-verify,.media-text a {text-decoration:underline;text-underline-offset:4px;color:var(--accent)}
+.reference-link,.cert-verify,.media-text a {text-decoration:underline;text-underline-offset:4px;color:var(--accent)}
 .more {display:flex;margin:25px auto 45px;white-space:normal}
 #awards {margin-top:32px}
 .connect {display:grid;grid-template-columns:1.1fr 1fr;gap:9%;align-items:center}
@@ -853,3 +853,6 @@ dialog::backdrop {background-color:#0e0e0eaa;backdrop-filter:blur(9px)}
   .activities strong {font-size:1.085rem}
   .activities .date {letter-spacing:.025em}
 }
+
+.reference-link {text-decoration-thickness:1px}
+.reference-link:hover,.reference-link:focus-visible {color:var(--text)}
