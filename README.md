@@ -9,11 +9,11 @@ When opened from your computer, video links go directly to YouTube. On a web ser
 ## Publish to GitHub Pages
 
 1. Extract the ZIP. Open the folder that contains `index.html`.
-2. Copy the extracted contents into the publishing root of your `FahimAhmad-BD.github.io` repository. Keep `index.html`, `.nojekyll`, `robots.txt`, `sitemap.xml` and the `css`, `js`, `docs`, `images`, `fonts` and `projects` folders together. The empty `.nojekyll` file is intentional. Preserve your repository's existing settings.
+2. Copy the extracted contents into the publishing root of your `FahimAhmad-BD.github.io` repository. Keep the Google ownership verification file, `CNAME`, `index.html`, `.nojekyll`, `robots.txt`, `sitemap.xml` and the `css`, `js`, `docs`, `images`, `fonts` and `projects` folders together. The empty `.nojekyll` file is intentional. Keep the custom domain set to `fahimahmad.com` in the repository’s Pages settings.
 3. Commit and push the changes to your GitHub Pages publishing branch. This package needs no dependencies or build command.
-4. After publication, open https://fahimahmad-bd.github.io/ and check the homepage, a project and both CV downloads.
+4. After publication, open https://fahimahmad.com/ and check the homepage, a project and both CV downloads.
 
-The homepage and six project pages retain their existing URLs. The canonical links, structured data, social previews, sitemap and robots.txt use https://fahimahmad-bd.github.io/. If you change domains, update that address in those files.
+The homepage and six project pages retain their existing paths. The canonical links, structured data, social previews, sitemap and robots.txt use https://fahimahmad.com/. If you change domains, update that address in those files.
 
 ## Glass theme and interaction
 
